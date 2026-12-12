@@ -30,6 +30,30 @@ Design rationale and trade-offs are documented in [`docs/`](docs/):
 | [REFLECTION](docs/REFLECTION.md) | What I learned — from VIC-20 to Holodeck in 4 days |
 | [STAKEHOLDER-SUMMARY](docs/STAKEHOLDER-SUMMARY.md) | Non-technical project summary |
 
+## Documentation reconciliation — 2026-12-11T16:55:18Z
+
+Document revision: v0.0.1 (documentation only; product release remains v3.2.3).
+PROPOSED under WP-R03 correction preparation; no runtime, release or historical
+ADR rewrite is included. Original acceptance dates remain unchanged.
+
+ADP owns reusable factory governance; this repository owns the WEB product and
+its eight preserved ADRs. ADR-001's original fixed 12-cell ceiling is partially
+superseded by ADR-006's configurable maximum 18; read original records at their
+dates. ADR-005/006/007 deliveries are bounded product evidence, not universal
+multi-model superiority or complete factory qualification. ADR-008 owns the
+native-product split. The Watch copy of WEB ADR-001–007 preserves import history;
+it is not a second factory authority. ADP ADR-001/005 represent reusable lessons.
+
+The tracked `.githooks/pre-commit` implementation exists, but the inspected
+checkout had unset `core.hooksPath` and no default `.git/hooks/pre-commit`.
+Hook enforcement is therefore not established in this checkout. Historical hook
+claims below are dated implementation history, not current activation evidence.
+No hook/configuration is installed or changed by this proposal.
+
+Change log: v0.0.1 — 2026-12-11T16:55:18Z — Date validation claims, clarify ADR ownership and
+partial supersession, and distinguish hook implementation from actual binding.
+
+
 ## AI Governance Validation
 
 Situation Monitor has completed two governed multi-model AI delivery validations.
@@ -43,7 +67,11 @@ The CARTO basemap now requires an API key. This release uses key-free OpenStreet
 | v3.1.0 | First end-to-end validation of the multi-model AI governance delivery pipeline (ADR-005) |
 | v3.2.0 | Governed repeatability and human decision authority validation on a harder data-model migration (ADR-006) |
 
-Latest validation:
+Latest retained accepted v3.2.3 result: 40/40 browser checks, with API compatibility
+and failure-state scope recorded in [API audit](docs/API-AUDIT-3.2.3.md) and
+[ADR-007](docs/ADR-007.md). These results are reused, not rerun here.
+
+Historical v3.2.0 validation (retained; not the latest release result):
 - Smoke tests: 29/29 passed
 - Playwright tests: 24/24 passed
 - Desktop Safari validated
